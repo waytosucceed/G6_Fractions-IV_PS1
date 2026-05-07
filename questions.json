@@ -1,0 +1,238 @@
+{
+  "heading": "G6_Addition, Subtraction & Conversion Of Improper, Whole Number & Proper Fraction",
+  "topics": [
+    {
+      "heading": "Addition, Subtraction & Conversion Of Improper, Whole Number & Proper Fraction",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the following addition.",
+      "<br>",
+      " 3 + ",
+      {"fraction": {"whole": "", "numerator": "2", "denominator": "5"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "2", "denominator": "5"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "2", "denominator": "5"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}}
+    ],
+    "input": ["", "", "", "", "", ""],
+    "answer": ["3", "1", "15", "5", "17", "5"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Complete the following addition.",
+      "<br>",
+
+      "4 + ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "8"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "8"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "8"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}}
+    ],
+    "input": ["", "", "", "", "", ""],
+    "answer": ["4", "1", "32", "8", "35", "8"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the following subtraction.",
+      "<br>",
+
+      "6 − ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "4"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " − ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "4"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " − ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "4"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}}
+    ],
+    "input": ["", "", "", "", "", ""],
+    "answer": ["6", "1", "24", "4", "23", "4"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Complete the following subtraction.",
+      "<br>",
+      
+      "7 − ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "5"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " − ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "5"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " − ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "5"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}}
+    ],
+    "input": ["", "", "", "", "", ""],
+    "answer": ["7", "1", "35", "5", "32", "5"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Liam finds a problem in his notebook which says:",
+      "<br>Convert ",
+      {"fraction": {"whole": "", "numerator": "18", "denominator": "6"}},
+      " to a whole number.",
+      "<br>Liam writes:",
+      "<br>18 ÷ 6 = 3",
+      "<br>So, ",
+      {"fraction": {"whole": "", "numerator": "18", "denominator": "6"}},
+      " as a whole number = 3",
+      "<br>Is Liam correct?"
+    ],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Maya finds a problem in her notebook which says:",
+      "<br>Convert ",
+      {"fraction": {"whole": "", "numerator": "16", "denominator": "4"}},
+      " to a whole number.",
+      "<br>Maya writes:",
+      "<br>16 ÷ 4 = 4",
+      "<br>So, ",
+      {"fraction": {"whole": "", "numerator": "16", "denominator": "4"}},
+      " as a whole number = 6",
+      "<br>Is Maya correct?"
+    ],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "What is the first step in converting ",
+      {"fraction": {"whole": "", "numerator": "19", "denominator": "5"}},
+      " to a mixed number?"
+    ],
+    "options": [
+      {"text": "Multiply 19 by 5"},
+      {"text": "Divide 19 by 5"},
+      {"text": "Divide 5 by 19"},
+      {"text": "Add 19 and 5"}
+    ],
+    "answer": 1
+  },
+  {
+  "questionNo": 8,
+  "question": [
+    "Identify the error in this conversion:",
+    "<br>Convert ",
+    {"fraction": {"whole": "", "numerator": "23", "denominator": "6"}},
+    " to a mixed number.",
+    "<br>23 ÷ 6 → Quotient = 3, Remainder = 5",
+    "<br>So, Mixed number = ",
+    {"fraction": {"whole": "3", "numerator": "5", "denominator": "6"}}
+  ],
+  "options": [
+    {"text": "Denominator is wrong"},
+    {"text": "Quotient is wrong"},
+    {"textParts": ["It should be &nbsp;", {"fraction": {"whole": "4", "numerator": "5", "denominator": "6"}}]},
+    {"text": "There is no error"}
+  ],
+  "answer": 3
+},
+  {
+    "questionNo": 9,
+    "question": [
+      "What is the correct first step in converting ",
+      {"fraction": {"whole": "3", "numerator": "4", "denominator": "5"}},
+      " to an improper fraction?"
+    ],
+    "options": [
+      {"text": "Multiply 5 × 3"},
+      {"text": "Add 3 + 5"},
+      {"text": "Subtract 4 from 5"},
+      {"text": "Add 5 to 4"}
+    ],
+    "answer": 0
+  },
+ {
+  "questionNo": 10,
+  "question": [
+    "Identify the error in this conversion:",
+    "<br>Convert ",
+    {"fraction": {"whole": "4", "numerator": "2", "denominator": "3"}},
+    " to an improper fraction.",
+    "<br>4 × 3 + 2 = 14",
+    "<br>So, Improper fraction = ",
+    {"fraction": {"whole": "", "numerator": "14", "denominator": "2"}}
+  ],
+  "options": [
+    {"text": "Numerator is wrong"},
+    {"text": "Denominator is wrong"},
+    {"textParts": ["It should be ", {"fraction": {"whole": "", "numerator": "3", "denominator": "14"}}]},
+    {"text": "There is no error"}
+  ],
+  "answer": 1
+},
+  {
+    "questionNo": 11,
+    "question": [
+      "Convert ",
+      {"fraction": {"whole": "", "numerator": "35", "denominator": "8"}},
+      " into a mixed number."
+    ],
+    "options": [
+       {"fraction": {"whole": "4", "numerator": "3", "denominator": "8"}},
+       {"fraction": {"whole": "4", "numerator": "5", "denominator": "8"}},
+       {"fraction": {"whole": "5", "numerator": "3", "denominator": "8"}},
+       {"fraction": {"whole": "35", "numerator": "1", "denominator": "8"}}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Convert 6",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "5"}},
+      " to an improper fraction."
+    ],
+    "options": [
+      {"fraction": {"whole": "", "numerator": "33", "denominator": "5"}},
+      {"fraction": {"whole": "", "numerator": "30", "denominator": "5"}},
+      {"fraction": {"whole": "", "numerator": "36", "denominator": "5"}},
+      {"fraction": {"whole": "", "numerator": "31", "denominator": "5"}}
+    ],
+    "answer": 0
+  }
+
+]
+
+    }
+  ]
+}
